@@ -3,7 +3,7 @@ import { createContext, type Context } from "react"
 export { createRoot } from "react-dom/client"
 export {
     createBrowserRouter, Outlet, RouterProvider, useLocation, useMatches,
-    useNavigate, useParams, useSearchParams, type RouteObject,
+    useNavigate, useNavigation, useParams, useSearchParams, type RouteObject,
 } from "react-router"
 
 type PageTitleSetter = (title: string | undefined) => void
