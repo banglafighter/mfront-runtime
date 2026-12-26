@@ -37,6 +37,11 @@
       "import": "./src/index.ts",
       "default": "./src/index.ts"
     },
+    "./axios": {
+      "types": "./src/axios/axios-adapter.ts",
+      "import": "./src/axios/axios-adapter.ts",
+      "default": "./src/axios/axios-adapter.ts"
+    },
     "./package.json": "./package.json"
   },
   "publishConfig": {
@@ -48,10 +53,16 @@
         "import": "./dist/index.js",
         "default": "./dist/index.js"
       },
+      "./axios": {
+        "types": "./dist/axios/axios-adapter.d.ts",
+        "import": "./dist/axios/axios-adapter.js",
+        "default": "./dist/axios/axios-adapter.js"
+      },
       "./package.json": "./package.json"
     }
   },
   "dependencies": {
+    "axios": "catalog:",
     "zustand": "catalog:",
     "@types/react": "catalog:"
   }
