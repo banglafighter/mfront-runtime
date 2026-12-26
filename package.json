@@ -44,6 +44,11 @@
       "import": "./src/axios/axios-adapter.ts",
       "default": "./src/axios/axios-adapter.ts"
     },
+    "./i18n": {
+      "types": "./src/i18n.ts",
+      "import": "./src/i18n.ts",
+      "default": "./src/i18n.ts"
+    },
     "./browser": {
       "types": "./src/browser.ts",
       "import": "./src/browser.ts",
@@ -65,6 +70,11 @@
         "import": "./dist/axios/axios-adapter.js",
         "default": "./dist/axios/axios-adapter.js"
       },
+      "./i18n": {
+        "types": "./dist/i18n.d.ts",
+        "import": "./dist/i18n.js",
+        "default": "./dist/i18n.js"
+      },
       "./browser": {
         "types": "./dist/browser.d.ts",
         "import": "./dist/browser.js",
@@ -75,6 +85,9 @@
   },
   "dependencies": {
     "react-router": "catalog:",
+    "i18next": "catalog:",
+    "i18next-browser-languagedetector": "catalog:",
+    "react-i18next": "catalog:",
     "axios": "catalog:",
     "zustand": "catalog:",
     "@types/react": "catalog:"
