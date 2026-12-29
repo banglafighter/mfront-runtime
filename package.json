@@ -40,8 +40,16 @@
     "version:release": "pnpm version patch --no-git-tag-version",
     "publish:release": "pnpm publish --tag latest"
   },
+  "dependencies": {
+    "react-router": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
+  },
   "devDependencies": {
+    "@types/react": "catalog:",
     "mfront-config": "workspace:*",
+    "react": "catalog:",
     "typescript": "catalog:"
   },
   "publishConfig": {
