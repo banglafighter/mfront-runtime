@@ -42,6 +42,9 @@
   },
   "dependencies": {
     "axios": "catalog:",
+    "i18next": "catalog:",
+    "i18next-browser-languagedetector": "catalog:",
+    "react-i18next": "catalog:",
     "react-router": "catalog:",
     "zustand": "catalog:"
   },

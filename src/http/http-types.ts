@@ -43,7 +43,7 @@ export interface HTTPRequest<T = unknown> {
     showLoader?: boolean
     download?: boolean | string
     onStart?: (request: HTTPRequest<T> & { url: string }) => void | Promise<void>
-    onSuccess?: (body: T, response: HTTPResponse<T>) => void
+    onSuccess?: (body: T | undefined, response: HTTPResponse<T>) => void
     onError?: (error: HTTPError, response: HTTPResponse<T>) => void
     onDownload?: (filename: string) => void
     onCancel?: () => void
@@ -59,7 +59,7 @@ export interface HTTPContext {
 }
 
 export interface HTTPClient {
-    setAppContext?(getContext: () => HTTPContext): void
+    setAppContext(getContext: () => HTTPContext): void
     request<T = unknown>(url: string, options?: HTTPRequest<T>): Promise<HTTPResponse<T>>
     get<T = unknown>(url: string, options?: HTTPRequest<T>): Promise<HTTPResponse<T>>
     post<T = unknown>(url: string, options?: HTTPRequest<T>): Promise<HTTPResponse<T>>
