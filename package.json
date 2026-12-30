@@ -41,15 +41,20 @@
     "publish:release": "pnpm publish --tag latest"
   },
   "dependencies": {
-    "react-router": "catalog:"
+    "axios": "catalog:",
+    "react-router": "catalog:",
+    "zustand": "catalog:"
   },
   "peerDependencies": {
-    "react": "catalog:"
+    "react": "catalog:",
+    "react-dom": "catalog:"
   },
   "devDependencies": {
     "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
     "mfront-config": "workspace:*",
     "react": "catalog:",
+    "react-dom": "catalog:",
     "typescript": "catalog:"
   },
   "publishConfig": {

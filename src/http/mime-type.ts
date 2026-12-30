@@ -1,0 +1,16 @@
+export const MimeType = {
+    json: "application/json",
+    text: "text/plain",
+    html: "text/html",
+    xml: "application/xml",
+    csv: "text/csv",
+    multipart: "multipart/form-data",
+    formUrlEncoded: "application/x-www-form-urlencoded",
+    binary: "application/octet-stream",
+    pdf: "application/pdf",
+    zip: "application/zip",
+    jpeg: "image/jpeg",
+    png: "image/png",
+    webp: "image/webp",
+    svg: "image/svg+xml",
+} as const
